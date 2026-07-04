@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smallest Number</title>
+</head>
+<body>
+
+    <h1>Find Smallest Number</h1>
+
+    <div id="output"></div>
+
+    <script>
+        let numbers = [12, 45, 7, 89, 23];
+
+        let smallest = numbers[0];
+
+        for (let i = 1; i < numbers.length; i++) {
+
+            if (numbers[i] < smallest) {
+                smallest = numbers[i];
+            }
+        }
+
+        console.log("Smallest Number = " + smallest);
+
+        document.getElementById("output").innerHTML =
+            "Smallest Number = " + smallest;
+    </script>
+
+</body>
+</html>

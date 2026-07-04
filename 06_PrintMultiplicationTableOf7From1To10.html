@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table of 7</title>
+</head>
+<body>
+
+    <h1>Multiplication Table of 7</h1>
+
+    <div id="output"></div>
+
+    <script>
+        let table = "";
+
+        for (let i = 1; i <= 10; i++) {
+            let result = "7 x " + i + " = " + (7 * i);
+
+            console.log(result);
+
+            table = table + result + "<br>";
+        }
+
+        document.getElementById("output").innerHTML = table;
+    </script>
+
+</body>
+</html>

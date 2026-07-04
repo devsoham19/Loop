@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Print Numbers Only</title>
+</head>
+<body>
+
+    <h1>Print Number Elements</h1>
+
+    <div id="output"></div>
+
+    <script>
+        let arr = ["Apple", 30, "Mango", 40, "Orange", 50];
+        let data = "";
+
+        for (let i = 0; i < arr.length; i++) {
+
+            if (typeof arr[i] == "number") {
+                console.log(arr[i]);
+
+                data = data + arr[i] + "<br>";
+            }
+        }
+
+        document.getElementById("output").innerHTML = data;
+    </script>
+
+</body>
+</html>
